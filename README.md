@@ -2,9 +2,17 @@
 
 一粒粒光盘成的圣诞树：先是一个写着名字的信封，点开后光点从地面升起，盘成一棵螺旋粒子树，树顶星、地面光环、心形流光，配色在金 / 玫瑰 / 冰蓝 / 青碧 / 松绿 / 紫夜间循环。纯静态单文件，无需构建。
 
-## 在线效果
+## 开启在线访问（只需做一次）
 
-部署到 GitHub Pages 后直接访问仓库地址即可。也可以本地双击 `index.html` 打开（无需服务器）。
+仓库里的代码已经齐了，剩下只需把 Pages 打开（这个开关只能由仓库主人在网页上点，API 无权限开）：
+
+1. 打开 `https://github.com/happyfix73/christmas-tree/settings/pages`
+2. **Source** 选 `Deploy from a branch`
+3. **Branch** 选 `main` + `/ (root)` → `Save`
+
+等 1 分钟左右，访问 **https://happyfix73.github.io/christmas-tree/** 即可。
+
+> 也可以直接双击 `index.html` 本地打开，效果完全一样。
 
 ## 自定义
 
